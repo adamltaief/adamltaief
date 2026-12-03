@@ -1,4 +1,3 @@
-<!-- Replace every YOUR_USERNAME and placeholder text. Save this as README.md in a repo named exactly like your username. -->
 
 <div align="center">
 
@@ -32,7 +31,7 @@
 ## 🛠️ Tech Stack
 
 <div align="center">
-**Web Development**
+Web Development
  
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -102,7 +101,7 @@
   </tr>
 </table>
 <div align="center">
-[**See more of my work on my portfolio →**](https://adamltaief.netlify.app)
+See more of my work on my portfolio → https://adamltaief.netlify.app
  
 </div>
 
